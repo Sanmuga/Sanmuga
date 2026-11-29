@@ -34,5 +34,4 @@
 
 ### Connect
 - 💼 [LinkedIn](https://linkedin.com/in/sanmugavadivel-k/)
-- 🌐 [Portfolio](https://www.datascienceportfol.io/sanmugavadivel)
 - 📫 [sanmugavadivel23@gmail.com](mailto:sanmugavadivel23@gmail.com)
