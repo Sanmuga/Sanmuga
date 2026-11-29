@@ -1,49 +1,38 @@
-<h1 align="center">Hi 👋, I'm Sanmugavadivel</h1>
-<h3 align="center">A passionate ML Engineer from India</h3>
+# Hi, I'm Sanmugavadivel 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sanmuga&label=Profile%20views&color=0e75b6&style=flat" alt="sanmuga" /> </p>
+**Quality Engineer & SDET** based in Bengaluru, India. I build scalable UI and API test automation frameworks, streamline regression cycles, and integrate automated quality gates into CI/CD pipelines.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sanmuga" alt="sanmuga" /></a> </p>
+---
 
-<p align="left"> <a href="https://twitter.com/sanmuga_23" target="blank"><img src="https://img.shields.io/twitter/follow/sanmuga_23?logo=twitter&style=for-the-badge" alt="sanmuga_23" /></a> </p>
+### About Me
+- 🔭 Focused on **UI & API Test Automation** using **Java, Selenium, TestNG, and REST Assured**
+- ⚙️ Integrating automated headless test suites into **GitHub Actions** and **Azure DevOps**
+- 🎓 B.Tech graduate in **Artificial Intelligence & Data Science** with strong foundations in **Python** and **SQL**
 
-- 🌱 I’m currently learning **Machine learning frameworks and algorithms**
+---
 
-- 👨‍💻 All of my projects are available at [Data Science Portfolio](https://www.datascienceportfol.io/sanmugavadivel)
+### Tech Stack
 
-- 📫 How to reach me **sanmugavadivel23@gmail.com**
+**Languages & Databases**  
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/sanmuga_23" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="sanmuga_23" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/sanmugavadivel-k/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-</p>
+**Automation & API Testing**  
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![TestNG](https://img.shields.io/badge/TestNG-C71A36?style=flat-square)
+![REST Assured](https://img.shields.io/badge/REST_Assured-2E7D32?style=flat-square)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <!-- Add correct links for the tools -->
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> 
-  <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> 
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
-  <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> 
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> 
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-  <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> 
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> 
-  <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> 
-  <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> 
-  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> 
-</p>
+**CI/CD & Tools**  
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=microsoftazure&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
 
-<h3 align="center">Support:</h3>
-<p align="center"><a href="https://www.buymeacoffee.com/sanmugavadw"> <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="sanmugavadw" /></a></p>
-<br><br>
+---
 
-<!-- Add correct links for the stats -->
-<p align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=sanmuga&show_icons=true&locale=en&layout=compact" alt="sanmuga" /></p>
-
-<p align="center">&nbsp;<img src="https://github-readme-stats.vercel.app/api?username=sanmuga&show_icons=true&locale=en" alt="sanmuga" /></p>
-
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=sanmuga&" alt="sanmuga" /></p>
+### Connect
+- 💼 [LinkedIn](https://linkedin.com/in/sanmugavadivel-k/)
+- 🌐 [Portfolio](https://www.datascienceportfol.io/sanmugavadivel)
+- 📫 [sanmugavadivel23@gmail.com](mailto:sanmugavadivel23@gmail.com)
